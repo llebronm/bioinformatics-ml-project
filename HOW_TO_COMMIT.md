@@ -4,7 +4,7 @@ git status
 
 git add .
 
-git commit -m "name commit"
+git commit -m "describe commit"
 
 git push
 
@@ -12,15 +12,17 @@ git push -u origin branch_name `cuando se hace por primera vez en una rama`
 
 git status
 
-### Push to Github
-
-git status
+### Merge working branch to main and Push main to Github
 
 git add .
 
-git commit -m "Describe the changes you made"
+git commit -m "Describe the work done on rf"
+
+git checkout main
 
 git pull origin main
+
+git merge 'branch_name'
 
 git push origin main
 
