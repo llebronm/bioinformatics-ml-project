@@ -39,6 +39,7 @@ The main goal is to compare different classification algorithms and identify the
 
 ## Project Structure
 
+```
 ├── data/
 |    └── processed/     # Generated expression matrices and metadata (not tracked in git)
 ├── docs/               # Project documentation
@@ -55,6 +56,7 @@ The main goal is to compare different classification algorithms and identify the
 ├── requirements.txt
 ├── pyproject.toml
 └── README.md
+```
 
 ## Pipeline
 
