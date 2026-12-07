@@ -47,6 +47,7 @@ The processing workflow includes:
   * Constructing raw count and TPM expression matrices.
   * Combining cancer and healthy samples into a unified dataset.
   * Creating the corresponding sample metadata and condition labels.
+
 Associated files:
 `01_data_processing.ipynb` | `src/data_process.py` 
 
@@ -58,6 +59,7 @@ The QC workflow includes:
   * Exploring sample-level expression distributions.
   * Applying variance stabilising transformation (VST) where appropriate for exploratory analysis.
   * Investigating sample similarities and expression patterns.
+
 Associated files:
 `02_data_qc.ipynb` | `src/data_validation.py` | `src/visualization.py`
 
