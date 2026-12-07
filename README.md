@@ -30,7 +30,7 @@ Two sample groups are considered:
 * Cancer: breast cancer tissue samples.
 * Healthy: healthy breast tissue samples.
 
-Downloaded expression files and metadata are saved locally in two folders based on sample groups (i.e. `DATOS_CANCER` for Cancer and `DATOS_CONTROL` for Healthy samples). Each folder contain TSV files and metadata JSON.to construct a unified dataset.
+Downloaded expression files and metadata are saved locally in two folders based on sample groups (i.e. `DATOS_CANCER` for Cancer and `DATOS_CONTROL` for Healthy samples). Each folder contain TSV files and metadata JSON to construct a unified dataset.
 
 The resulting dataset contains a gene expression matrix in which rows represent samples and columns represent genes. Each sample is assigned a condition label (Cancer or Healthy).
 
