@@ -65,23 +65,32 @@ Associated files:
 
 ### 3. Differential Expression Analysis (DEA) and Feature Selection
 DEA is performed to identify genes whose expression differs between cancer and healthy samples.
+
 DEA is primarily used as a feature selection method for the classification models.
+
 The procedure will be integrated into the nested cross-validation pipeline.
+
 The QC workflow includes:
   * Rank genes according to their adjusted p-values (padj) and differential expression statistics.
   * Generate feature sets containing different numbers of top-ranked genes (e.g. 50, 100, 200, etc.).
   * Construct the training and validation matrices using the selected genes.
   * Evaluate how the number of selected genes affects classification performance.
-  * Fit DEA using only the training samples of each cross-validation split
+  * Fit DEA using only the training samples of each cross-validation split.
+
 Associated files:
 `03_cross-validation.ipynb` | `src/dea.py`
+
 Important: DEA and feature selection must be repeated independently within each training fold. Validation samples must never be used to identify or rank genes. This prevents data leakage and provides a more reliable estimate of model generalisation.
 
 ### 4. Machine Learning Classification
 ML is used to predict whether an RNA-seq sample corresponds to healthy breast tissue or breast cancer.
+
 Four classification algorithms are comapred.
+
 Each model will be evaluated using different feature set sizes obtained through DEA (top 50, 100, 200, etc.).
+
 The procedure will be integrated into the nested cross-validation pipeline.
+
 Classification task:
 Class | Meaning
 --- | ---
