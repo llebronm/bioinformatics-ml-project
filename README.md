@@ -107,9 +107,13 @@ XGBoost | Gradient-boosting algorithm that builds decision trees sequentially, c
 
 ### 5. Hyperparameter Optimisation
 Each classification algorithm will undergo hyperparameter optimisation to identify the configurations that provide the best predictive performance using:
+
 * Grid Search: systematically evaluates predefined combinations of hyperparameters.
+
 or
+
 * Random Search: evaluates a predefined number of randomly sampled hyperparameter combinations.
+
 The optimisation process will explore model-specific parameters, such as:
   * Regularisation strength and L1/L2 balance for Logistic Regression.
   * Kernel type, regularisation strength (C) and kernel parameters (gamma) for SVM.
@@ -118,7 +122,9 @@ The optimisation process will explore model-specific parameters, such as:
 
 ### 6. Nested Cross-Validation
 Nested cross-validation will be used to compare the models and obtain a robust estimate of their generalisation performance.
-The procedure consists of two levels:
+
+The procedure consists of:
+
 *A. Outer Cross-Validation – Model Evaluation*
   * Split the dataset into stratified training and validation folds.
   * Keep each outer validation fold completely independent from model development.
@@ -127,6 +133,7 @@ The procedure consists of two levels:
   * Aggregate predictions across outer folds to estimate overall model performance.
 
 *B. Inner Cross-Validation – Feature Selection and Hyperparameter Optimisation*
+
 Within each outer training set:
   * Perform stratified inner cross-validation.
   * Fit DEA independently using the training portion of each inner split.
@@ -150,17 +157,11 @@ Since the primary objective is to avoid missing cancer samples, **`recall (sensi
 Metric | Purpose
 --- | ---
 Recall (Cancer) | Measures the proportion of actual cancer samples correctly identified. Primary optimisation metric.
---- | ---
 Precision | Measures how many samples predicted as cancer are actually cancer.
---- | ---
 F1-score | Balances precision and recall.
---- | ---
 Specificity | Measures the proportion of healthy samples correctly identified.
---- | ---
 Accuracy | Measures the overall proportion of correct predictions.
---- | ---
 ROC-AUC | Measures the ability to distinguish between cancer and healthy samples across classification thresholds.
---- | ---
 Confusion Matrix | Provides an overview of true positives, false positives, true negatives and false negatives.
 
 The final objective is to identify the classification approach that maximises cancer detection while maintaining an acceptable balance between false positives and false negatives.
