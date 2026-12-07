@@ -95,18 +95,14 @@ Classification task:
 Class | Meaning
 --- | ---
 Cancer | Breast cancer sample
---- | ---
 Healthy | Healthy breast tissue sample
 
 Models to be evaluated:
 Model | Description
 --- | ---
 Logistic Regression (Elastic Net) | Linear classification model combining L1 and L2 regularisation. Helps control model complexity and reduce the influence of less informative genes.
---- | ---
 Support Vector Machine (SVM) | Finds decision boundaries that separate the two classes. Both linear and Radial Basis Function (RBF) kernels will be investigated.
---- | ---
 Random Forest | Ensemble of decision trees that combines multiple predictions. Can capture non-linear relationships and interactions between genes.
---- | ---
 XGBoost | Gradient-boosting algorithm that builds decision trees sequentially, correcting errors from previous trees. Can capture complex patterns in gene expression data.
 
 ### 5. Hyperparameter Optimisation
