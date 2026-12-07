@@ -176,7 +176,6 @@ The final objective is to identify the classification approach that maximises ca
 - pandas and NumPy
 - SciPy
 - Matplotlib and Seaborn
-- scikit-learn
 - Jupyter Notebooks
 - Visual Studio Code
 
